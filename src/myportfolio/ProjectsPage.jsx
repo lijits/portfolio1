@@ -24,7 +24,7 @@ const ProjectsPage = React.forwardRef((props, ref) => {
       category: "E-COMMERCE UI",
       description: "Luxury jewelry e-commerce website featuring product showcase galleries, category sections, ticker banners, and custom styling.",
       tech: ["HTML5", "CSS3", "Bootstrap", "JavaScript"],
-      github: "https://github.com/lijits/slfprjct" // Update this if your repository name differs
+      github: "https://github.com/lijits/slfprjct"
     },
     {
       id: "04",
@@ -33,6 +33,14 @@ const ProjectsPage = React.forwardRef((props, ref) => {
       description: "Mobile-responsive restaurant web application featuring menu sections, popular dishes, location details, and Tailwind CSS styling.",
       tech: ["React.js", "Tailwind CSS", "JavaScript"],
       github: "https://github.com/lijits/restaurant-website"
+    },
+    {
+      id: "05",
+      title: "AuraStyle",
+      category: "E-COMMERCE / FASHION UI", // Update category as needed
+      description: "Modern fashion and lifestyle storefront featuring curated collections, responsive product grids, and interactive styling.", // Update description
+      tech: ["React.js", "Node.js", "Express", "MongoDB"], // Update tech stack
+      github: "https://github.com/lijits/aurastyle" // Replace with your exact AuraStyle repo link
     }
   ];
 
@@ -46,7 +54,7 @@ const ProjectsPage = React.forwardRef((props, ref) => {
       <div style={{ display: 'flex', flexDirection: 'column', gap: '24px', maxWidth: '600px', margin: '0 auto' }}>
         {projects.map((project, index) => (
           <div 
-            key={index} 
+            key={project.id} 
             style={{ 
               background: '#161616', 
               border: '1px solid rgba(255,255,255,0.1)', 

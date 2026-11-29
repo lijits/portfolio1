@@ -35,6 +35,13 @@ const SkillsPage = forwardRef((props, ref) => {
               VS Code, Git, GitHub, Postman (API Testing), Nodemon
             </p>
           </div>
+
+          <div className="p-2.5 border-l-4 border-slate-400 bg-neutral-800 rounded shadow-md">
+            <h6 className="font-bold text-white text-xs mb-1">🤖 AI & Developer Productivity</h6>
+            <p className="text-[11px] text-slate-300 leading-relaxed mb-0">
+              Prompt Engineering, AI-Assisted Coding & Debugging (ChatGPT, Gemini), Rapid UI Prototyping
+            </p>
+          </div>
         </div>
       </div>
 

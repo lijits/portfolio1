@@ -13,14 +13,12 @@ const ContactPage = forwardRef((props, ref) => {
         <p className="small text-muted mb-4">Available for Full Stack Development roles and collaborative web application projects.</p>
 
         <div className="text-start bg-secondary bg-opacity-25 p-3 rounded mb-4">
-          <p className="small mb-2">📧 <strong>Email:</strong> <a href="mailto:lijijomijomi@gmail.com" className="text-warning text-decoration-none">lijijomijomi@gmail.com</a></p>
+          <p className="small mb-2">📧 <strong>Email:</strong> <a href="mailto:lijits93@gmail.com" className="text-warning text-decoration-none">lijits93@gmail.com</a></p>
           <p className="small mb-2">📞 <strong>Phone:</strong> +91 6235005440 | +91 7904791956</p>
           <p className="small mb-0">📍 <strong>Location:</strong> Parassala, Trivandrum, Kerala, India</p>
         </div>
 
-        <button className="btn btn-warning btn-lg w-100 fw-bold shadow" onClick={props.onHireMeClick}>
-          💼 Hire Me Now
-        </button>
+        
       </div>
     </div>
   );
