@@ -20,7 +20,7 @@ const EducationPage = forwardRef((props, ref) => {
               2026 – Present
             </span>
             <h5 className="font-bold text-white text-sm mb-0.5">
-              GET Innovative, Nagercoil
+              GETStack Technologies, Mulagumoodu / Azhagiyamandapam 
             </h5>
             <h6 className="text-xs text-yellow-400 font-medium mb-1">
               Full-Stack Web Development
