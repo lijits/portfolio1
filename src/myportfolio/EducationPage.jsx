@@ -17,10 +17,10 @@ const EducationPage = forwardRef((props, ref) => {
           {/* Card 1: Full-Stack Training */}
           <div className="mb-3 p-3 bg-neutral-800 border-l-4 border-yellow-500 rounded shadow-md">
             <span className="inline-block bg-yellow-500 text-neutral-950 font-bold text-[10px] px-2 py-0.5 rounded mb-1">
-              2026 – Present
+              2026 
             </span>
             <h5 className="font-bold text-white text-sm mb-0.5">
-              GETStack Technologies, Mulagumoodu / Azhagiyamandapam 
+              GET INNOVATIVE,Nagercoil
             </h5>
             <h6 className="text-xs text-yellow-400 font-medium mb-1">
               Full-Stack Web Development
