@@ -37,10 +37,18 @@ const ProjectsPage = React.forwardRef((props, ref) => {
     {
       id: "05",
       title: "AuraStyle",
-      category: "E-COMMERCE / FASHION UI", // Update category as needed
-      description: "Modern fashion and lifestyle storefront featuring curated collections, responsive product grids, and interactive styling.", // Update description
-      tech: ["React.js", "Node.js", "Express", "MongoDB"], // Update tech stack
-      github: "https://github.com/lijits/aurastyle" // Replace with your exact AuraStyle repo link
+      category: "E-COMMERCE / FASHION UI",
+      description: "Modern fashion and lifestyle storefront featuring curated collections, responsive product grids, and interactive styling.",
+      tech: ["React.js", "Node.js", "Express", "MongoDB"],
+      github: "https://github.com/lijits/aurastyle"
+    },
+    {
+      id: "06",
+      title: "KindredStage",
+      category: "FULL-STACK WEB APPLICATION",
+      description: "Social platform featuring AI-conducted contests and community societal debates with user authentication, RESTful APIs, and MySQL integration.",
+      tech: ["React.js", "Node.js", "Express", "MySQL"],
+      github: "https://github.com/lijits/kindredstage"
     }
   ];
 
