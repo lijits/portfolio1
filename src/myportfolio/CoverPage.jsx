@@ -1,5 +1,5 @@
 import React from 'react';
-import profileImg from '../assets/ll.png';
+import profileImg from '../assets/LJTS.png';
 
 const CoverPage = React.forwardRef((props, ref) => {
   return (
